@@ -9,7 +9,7 @@ require (
 	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/protoreg/v6 v6.0.0
 	github.com/stretchr/testify v1.12.1
-	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb
+	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006
 	google.golang.org/protobuf v1.36.12
 )
 
