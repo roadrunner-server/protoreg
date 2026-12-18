@@ -16,7 +16,7 @@ require (
 
 require (
 	github.com/golang/protobuf v1.5.4 // indirect
-	github.com/petermattis/goid v0.0.0-20261217191503-23005664ab02 // indirect
+	github.com/petermattis/goid v0.0.0-20261217195242-a75ce129392c // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
