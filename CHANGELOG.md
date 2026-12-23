@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/protoreg/compare/v6.0.0...v6.0.1) (2026-12-23)
+## 6.0.1 (2026-12-23)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([ea206f6](https://github.com/roadrunner-server/protoreg/commit/ea206f6f769ca81970994e425572c3a18be64b5e))
+- 📦 **Dependencies**: Update `github.com/jhump/protoreflect/v2` to `v2.0.1`, `github.com/roadrunner-server/endure/v2` to `v2.7.2`, `github.com/roadrunner-server/errors` to `v1.6.0`, `golang.org/x/sync` to `v0.25.0`, `google.golang.org/genproto`, and the Go toolchain to `go1.27.5`.
