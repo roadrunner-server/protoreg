@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.2](https://github.com/roadrunner-server/protoreg/compare/v6.0.1...v6.0.2) (2026-12-29)
+## 6.0.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.2 release ([f191b40](https://github.com/roadrunner-server/protoreg/commit/f191b4075bff354abad51b8c29e797e60a43827b))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/endure/v2` to `v2.7.3`, `github.com/petermattis/goid`, and refresh test dependencies.
 
 ## 6.0.1 (2026-12-23)
 
