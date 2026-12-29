@@ -26,7 +26,7 @@ require (
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
-	github.com/petermattis/goid v0.0.0-20261222111400-54e79c568818 // indirect
+	github.com/petermattis/goid v0.0.0-20261228125931-fce0e5ba4d8e // indirect
 	github.com/roadrunner-server/errors v1.6.0 // indirect
 	github.com/sagikazarmark/locafero v0.12.0 // indirect
 	github.com/spf13/afero v1.16.1 // indirect
