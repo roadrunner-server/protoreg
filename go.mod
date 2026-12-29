@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/jhump/protoreflect v1.19.0
 	github.com/jhump/protoreflect/v2 v2.0.1
-	github.com/roadrunner-server/endure/v2 v2.7.2
+	github.com/roadrunner-server/endure/v2 v2.7.3
 	github.com/roadrunner-server/errors v1.6.0
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/genproto v0.0.0-20261221170044-6871568f69e5
